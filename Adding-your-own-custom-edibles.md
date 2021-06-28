@@ -41,3 +41,4 @@ As of version 1.3 of Dimensional Edibles, you can add your own custom cakes / ap
     - CraftTweaker examples:
         - `<dimensionaledibles:custom_cake>.withTag({cakeName: "Mining Dimension", dimID: 6})`
         - `<dimensionaledibles:custom_apple>.withTag({appleName: "Mining Dimension", dimID: 6})`
+    - If you've found yourself lost while trying to create a recipe for your custom edibles with CraftTweaker, you can always hold the custom edibles on your hand and use `/ct hand` to dump the full item ID along with the NBT tags
