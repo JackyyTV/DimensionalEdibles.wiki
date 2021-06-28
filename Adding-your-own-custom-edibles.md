@@ -31,3 +31,10 @@ As of version 1.3 of Dimensional Edibles, you can add your own custom cakes / ap
     }
     ```
 - You may add as many custom cakes / apples as you like, but you have to add the crafting recipes for the cakes / apples yourself via CraftTweaker as this feature is mainly intended for modpack creators
+
+- To add custom recipe for a specific custom cake / apple, the item IDs you need to be using would be:
+    - `dimensionaledibles:custom_cake` for the cake
+        - NBT string value `cakeName` for the dimension name of the cake
+    - `dimensionaledibles:custom_apple` for the apple
+        - NBT string value `appleName` for the dimension name of the apple
+    - NBT integer value `dimID` for the dimension ID of both the cake and the apple
