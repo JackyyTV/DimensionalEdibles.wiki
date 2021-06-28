@@ -38,3 +38,6 @@ As of version 1.3 of Dimensional Edibles, you can add your own custom cakes / ap
     - `dimensionaledibles:custom_apple` for the apple
         - NBT string value `appleName` for the dimension name of the apple
     - NBT integer value `dimID` for the dimension ID of both the cake and the apple
+    - CraftTweaker examples:
+        - `<dimensionaledibles:custom_cake>.withTag({cakeName: "Mining Dimension", dimID: 6})`
+        - `<dimensionaledibles:custom_apple>.withTag({appleName: "Mining Dimension", dimID: 6})`
